@@ -5,7 +5,7 @@ import { IonHeader, IonToolbar, IonTitle, IonContent, IonCard, IonCardContent, I
   selector: 'app-home',
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonCardContent, IonCardHeader, IonCardTitle, IonCardSubtitle, IonMenu, IonCard, IonButton, IonIcon, IonButtons, IonMenuButton],
+  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonCardContent, IonCardHeader, IonCardTitle, IonCardSubtitle, IonMenu, IonCard, IonButton, IonButtons, IonMenuButton],
 })
 export class HomePage {
   constructor() {}

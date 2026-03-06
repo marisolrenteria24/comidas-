@@ -35,3 +35,94 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+/* ==========================================================================
+   ESTILO FINAL SOFISTICADO: RECETARIO APP
+   ========================================================================== */
+
+/* 1. ENCABEZADO DEL MENÚ (Color Midnight Blue) */
+ion-menu ion-toolbar {
+  --background: #2c3e50 !important;
+  --color: #ffffff !important;
+  --padding-top: 15px;
+  --padding-bottom: 15px;
+  border-bottom: none !important;
+}
+
+ion-menu ion-title {
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 15px !important;
+}
+
+/* 2. CUERPO DEL MENÚ Y LISTA */
+ion-menu ion-content {
+  --background: #f4f7f6 !important; /* Gris muy claro */
+}
+
+ion-menu ion-list {
+  background: #f4f7f6 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* 3. BOTONES DEL MENÚ (Sin espacios entre ellos) */
+ion-menu ion-item {
+  --border-style: none !important;
+  --background: #f4f7f6 !important;
+  margin: 0 !important; /* Quita las franjas blancas de separación */
+  padding: 0 !important;
+  height: 55px; /* Altura elegante */
+  --inner-padding-end: 20px;
+  --padding-start: 20px;
+  /* Línea divisoria casi invisible para sofisticación */
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Ajuste para que el texto no se pegue al icono */
+ion-menu ion-label {
+  margin-top: 0 !important;
+  padding-left: 5px;
+}
+
+/* FORZAR VISIBILIDAD DE ICONOS EN EL MENÚ */
+ion-menu ion-item ion-icon {
+  display: inline-block !important; /* Asegura que no esté oculto */
+  visibility: visible !important;
+  color: #2c3e50 !important; /* Tu Azul Medianoche */
+  font-size: 24px !important; /* Tamaño un poco más grande para que luzcan */
+  margin-inline-end: 16px !important; /* Espacio real entre icono y texto */
+  opacity: 1 !important;
+}
+
+/* 5. EFECTO AL PASAR EL CURSOR (Azul Glaciar) */
+ion-menu ion-item:hover {
+  --background: #e3f2fd !important;
+}
+
+ion-menu ion-item:hover ion-label,
+ion-menu ion-item:hover ion-icon {
+  color: #0054e9 !important; /* Resalte en tu azul de acción */
+}
+
+/* 6. ESTILO PARA LOS BOTONES "VER MÁS" EN EL HOME */
+.btn-receta {
+  --background: #2c3e50 !important; /* Combinando con el menú */
+  --color: #ffffff !important;
+  --border-radius: 8px;
+  --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-weight: 600;
+  margin-top: 15px;
+  text-transform: none; /* Se ve más moderno en minúsculas/normal */
+}
+
+/* 7. COLOR DEL BOTÓN HAMBURGUESA (MENÚ) */
+ion-menu-button {
+  --color: #2c3e50 !important;
+}
+
+/* Si quieres que el icono de "atrás" en otras páginas también combine */
+ion-back-button {
+  --color: #2c3e50 !important;
+}

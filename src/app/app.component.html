@@ -1,11 +1,50 @@
 <ion-app>
-    <ion-menu contentId="main-content">
+  <ion-menu contentId="main-content" type="overlay">
     <ion-header>
-      <ion-toolbar color="tertiary">
-        <ion-title>Menu Content</ion-title>
+      <ion-toolbar>
+        <ion-title>Menú</ion-title>
       </ion-toolbar>
     </ion-header>
-    <ion-content class="ion-padding">This is the menu content.</ion-content>
+    
+    <ion-content>
+      <ion-list lines="none" style="padding: 0;"> <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/home" detail="false">
+            <ion-icon name="home-outline" slot="start"></ion-icon>
+            <ion-label>Inicio</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/breakfast" detail="false">
+            <ion-icon name="cafe-outline" slot="start"></ion-icon>
+            <ion-label>Desayunos</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/lunch" detail="false">
+            <ion-icon name="restaurant-outline" slot="start"></ion-icon>
+            <ion-label>Comidas</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/dinner" detail="false">
+            <ion-icon name="moon-outline" slot="start"></ion-icon>
+            <ion-label>Cenas</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/snacks" detail="false">
+            <ion-icon name="fast-food-outline" slot="start"></ion-icon>
+            <ion-label>Snacks</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+      </ion-list>
+    </ion-content>
   </ion-menu>
+
   <ion-router-outlet id="main-content"></ion-router-outlet>
 </ion-app>

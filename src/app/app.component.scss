@@ -1,0 +1,48 @@
+/* Estilo general del Menú */
+ion-menu {
+  // Ajustamos el color del encabezado al azul de tu botón
+  ion-toolbar {
+    --background: #0054e9; // El azul vibrante de tu imagen
+    --color: white;
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+  }
+
+  ion-title {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+}
+
+/* Estilo para la lista y los ítems */
+ion-list {
+  background: transparent;
+  padding-top: 20px;
+}
+
+ion-item {
+  // Quitamos la línea de abajo para un look más moderno
+  --border-style: none;
+  --background: transparent;
+  
+  // Espaciado para que no se vea amontonado
+  margin-bottom: 5px;
+  
+  ion-icon {
+    color: #0054e9; // Iconos azules para combinar
+    font-size: 20px;
+    margin-right: 10px;
+  }
+
+  ion-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333; // Un gris oscuro casi negro como tus títulos
+  }
+}
+
+/* Efecto visual al pasar el mouse o tocar */
+ion-item:hover {
+  --background: #f0f5ff; // Un azul muy clarito de fondo
+  --border-radius: 0 20px 20px 0; // Curva elegante a la derecha
+}
