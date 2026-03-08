@@ -1,0 +1,23 @@
+.fondo{
+  --background: rgb(115, 143, 235);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card{
+  border-radius: 15px;
+  text-align: center;
+  background-color: #313cd4;
+}
+
+
+ion-card-title{
+  font-size: 28px;
+  font-weight: bold;
+  color: #7186e4;
+}
+ion-button{
+  --background: rgb(22, 50, 87);
+  --color: white;
+}
