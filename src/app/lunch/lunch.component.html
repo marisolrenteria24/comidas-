@@ -1,37 +1,197 @@
-<ion-card>
-  <ion-card-header>
-    <ion-card-title>Comidas</ion-card-title>
-    <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
-  </ion-card-header>
-  <ion-card-content>
-    <ion-list>
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Enchiladas verder</ion-label>
-      </ion-item>
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+      
+    </ion-buttons>
+    <ion-title>Comidas</ion-title>
+  </ion-toolbar>
+</ion-header>
 
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Enselada de atún</ion-label>
-      </ion-item>
+<ion-content [fullscreen]="true">
+  <ion-card>
+    <img class="card-img"
+      alt="Enchiladas verdes"
+      src="https://familiakitchen.com/wp-content/uploads/2021/01/iStock-1178656148-enchiladas-low-res-v3.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Enchiladas verdes </ion-card-title>
+      <ion-card-subtitle>Un clásico mexicano lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
 
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Quesadillas fritas</ion-label>
-      </ion-item>
+    <ion-card-content>
+      Suaves tortillas rellenas, bañadas en una deliciosa salsa verde hecha con tomatillo y especias, acompañadas con crema, queso y un toque de cebolla. Una receta tradicional, perfecta para disfrutar de una comida casera y reconfortante.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+     
+    </ion-card-content>
+  </ion-card>
 
-      <ion-item lines="none">
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Pollo en salsa de chipotle</ion-label>
-      </ion-item>
-    </ion-list>
-  </ion-card-content>
-</ion-card>
+  
+  <ion-card>
+    <img
+      alt="wok de fideos de calabazin con verduras"
+      src="https://www.recetassinlactosa.com/wp-content/uploads/2016/03/Espaguetis-de-calabacin-con-pesto-vegano.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Wok de fideos de calabazin con verduras </ion-card-title>
+      <ion-card-subtitle>Una opción ligera y llena de color</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Delicados fideos de calabacín salteados al wok con una mezcla de verduras frescas y crujientes. Una receta saludable, 
+      llena de sabor y perfecta para disfrutar una comida ligera y nutritiva.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Salmón al horno"
+      src="https://www.pescanova.es/wp-content/uploads/2021/09/salmon-con-nata-y-champinones-al-horno.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Salmón al horno</ion-card-title>
+      <ion-card-subtitle>Un plato saludable y lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Filete de salmón horneado a la perfección, jugoso por dentro y 
+      ligeramente dorado por fuera, acompañado con un toque de especiasy hierbas aromáticas. 
+       <br>
+       <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Solomillo de cerdo con membrillo"
+      src="https://www.gastronosfera.com/sites/default/files/body/2024/1_1.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Solomillo de cerdo con membrillo </ion-card-title>
+      <ion-card-subtitle>Una combinación dulce y sofisticada</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Jugoso solomillo de cerdo acompañado con el delicado sabor del membrillo, creando una mezcla perfecta entre lo dulce y lo salado. Una receta elegante y deliciosa, ideal para una cena especial llena de sabor.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Pizza de pan francés"
+      src="https://previews.123rf.com/images/mackoflower/mackoflower2009/mackoflower200900846/156236656-supreme-french-bread-pizza-with-pepperoni-sausage-black-olives-red-onion-and-green-bell-pepper.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Pizza de pan francés </ion-card-title>
+      <ion-card-subtitle>Rápida, crujiente y deliciosa</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Pan francés tostado y cubierto con salsa de tomate, queso derretido y tus ingredientes favoritos. 
+      Una receta práctica y llena de sabor, perfecta para una cena rápida o un antojo delicioso.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Hamburguesa de pavo casera"
+      src="https://gourmet.iprospect.cl/wp-content/uploads/2016/09/hamb-de-pavo.jpg-editada.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Hamburguesa de pavo casera</ion-card-title>
+      <ion-card-subtitle>Una opción jugosa y más ligera</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Deliciosa hamburguesa preparada con carne de pavo sazonada, cocinada hasta quedar jugosa y acompañada con pan suave, verduras frescas y tus aderezos favoritos. 
+      Una receta casera, saludable y llena de sabor.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Pechuga de pollo rellena"
+      src="https://www.annarecetasfaciles.com/files/cordon-bleub.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Pechuga de pollo rellena </ion-card-title>
+      <ion-card-subtitle>Una combinación cremosa y deliciosa</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Jugosa pechuga de pollo rellena con suave queso derretido y jamón, cocinada hasta quedar dorada por fuera y tierna por dentro. Una receta casera, sencilla y 
+      llena de sabor, perfecta para una comida especial.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Fajitas de pollo con pimientos"
+      src="https://www.recetasnestle.com.co/sites/default/files/srh_recipes/4b9a0c716b323d87567f21e1e1560d02.png"
+    />
+    <ion-card-header>
+      <ion-card-title>Fajitas de pollo con pimientos </ion-card-title>
+      <ion-card-subtitle>Un plato colorido y lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Jugosas tiras de pollo salteadas con pimientos frescos y especias aromáticas, creando una mezcla deliciosa y llena de color. 
+      Una receta práctica y sabrosa, perfecta para disfrutar en tortillas calientes.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+   <ion-card>
+    <img
+      alt="Pollo agridulce"
+      src="https://editorialtelevisa.brightspotcdn.com/dims4/default/3585914/2147483647/strip/true/crop/797x448+0+39/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-editorial-televisa.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3b%2F97%2F30c6158f4121af234cce5e565fe9%2Fpollo-agriculde.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Pollo agridulce </ion-card-title>
+      <ion-card-subtitle>Una mezcla perfecta de sabores</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+     Tiernos trozos de pollo cubiertos con una deliciosa salsa agridulce, que combina el equilibrio ideal entre lo dulce y lo salado. Una receta llena de sabor y color, 
+     perfecta para acompañar con arroz y disfrutar en cualquier ocasión.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+   <ion-card>
+    <img
+      alt="Espaguetis a la boloñesa"
+      src="https://recetasdecocina.elmundo.es/wp-content/uploads/2025/08/espaguetis-a-la-bolonesa-1024x683.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title> Espagueti a la boloñesa </ion-card-title>
+      <ion-card-subtitle>Un clásico lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+     Deliciosos espaguetis acompañados con una rica salsa boloñesa preparada con carne, tomate y especias que realzan su sabor. Una receta tradicional,
+      perfecta para disfrutar en una comida casera y reconfortante.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-menu side="end" contentId="main-content"> </ion-menu
+></ion-content>

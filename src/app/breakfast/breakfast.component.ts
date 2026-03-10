@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
-import { IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonList, IonItem, IonThumbnail, IonLabel, IonApp, IonMenu, IonHeader, IonToolbar, IonTitle, IonContent, IonMenuToggle, IonIcon, IonRouterOutlet, IonButtons, IonMenuButton } from "@ionic/angular/standalone";
+import { IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonList, IonItem, IonThumbnail, IonLabel, IonMenu, IonButton, IonContent, IonTitle, IonMenuButton, IonButtons, IonToolbar, IonHeader } from "@ionic/angular/standalone";
 
 @Component({
   selector: 'app-breakfast',
   templateUrl: './breakfast.component.html',
   styleUrls: ['./breakfast.component.scss'],
-  imports: [IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonList, IonItem, IonThumbnail, IonLabel, IonHeader, IonToolbar, IonTitle, IonButtons, IonMenuButton, IonIcon],
+  imports: [IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonMenu, IonButton, IonContent, IonTitle, IonMenuButton, IonButtons, IonToolbar, IonHeader],
 })
 export class BreakfastComponent  implements OnInit {
 

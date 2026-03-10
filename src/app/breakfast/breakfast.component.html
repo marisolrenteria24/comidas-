@@ -1,45 +1,196 @@
 <ion-header>
-  <!--<ion-toolbar>
+  <ion-toolbar>
     <ion-buttons slot="start">
       <ion-menu-button></ion-menu-button>
+      
     </ion-buttons>
-    <ion-title>Recetas de Comida</ion-title>
-  </ion-toolbar> -->
+    <ion-title>Desayuno</ion-title>
+  </ion-toolbar>
 </ion-header>
-<ion-card>
-  <ion-card-header>
-    <ion-card-title>Desayunos</ion-card-title>
-    <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
-  </ion-card-header>
-  <ion-card-content>
-    <ion-list>
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Chilaquiles</ion-label>
-      </ion-item>
 
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Enchiladas</ion-label>
-      </ion-item>
+<ion-content [fullscreen]="true">
+  <ion-card>
+    <img class="card-img"
+      alt="lasaña de carne"
+      src="https://editorialtelevisa.brightspotcdn.com/wp-content/uploads/2021/04/chilaquiles-verdes-con-huevo.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Chilaquiles con pollo y huevo </ion-card-title>
+      <ion-card-subtitle>Un desayuno mexicano lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
 
-      <ion-item>
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Ensalada de fruta</ion-label>
-      </ion-item>
+    <ion-card-content>
+      Crujientes totopos bañados en una deliciosa salsa, acompañados con jugoso pollo desmenuzado y huevo, creando una combinación perfecta de sabores y texturas. Una receta tradicional, 
+      ideal para disfrutar un desayuno o brunch lleno de sabor.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+     
+    </ion-card-content>
+  </ion-card>
 
-      <ion-item lines="none">
-        <ion-thumbnail slot="start">
-          <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
-        </ion-thumbnail>
-        <ion-label>Hot cakes</ion-label>
-      </ion-item>
-    </ion-list>
-  </ion-card-content>
-</ion-card>
+  
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://resizer.glanacion.com/resizer/v2/tostadas-francesas-saludables-con-frutos-6DBTOKAYK5C6HFTQNK2FHUMB7U.jpg?auth=62f80648bc4eb0a54a18ed46ab05b49d72f0567ed5e247d94bfe3d79b12d3b10&width=420&height=280&quality=70&smart=true"
+    />
+    <ion-card-header>
+      <ion-card-title>Tostadas francesas con frutos rojos</ion-card-title>
+      <ion-card-subtitle>Un desayuno dulce y elegante</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Suaves tostadas doradas a la perfección, acompañadas con una mezcla de frutos rojos frescos y un toque dulce que realza su sabor. Una receta deliciosa y reconfortante, 
+      ideal para empezar el día con algo especial.
+      <br>
+      <ion-button  class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://www.gastrolabweb.com/u/fotografias/m/2022/12/10/f414x232-39179_52918_5050.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Omelette relleno de champiñones y queso</ion-card-title>
+      <ion-card-subtitle>Un desayuno suave y lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Esponjoso omelette preparado con huevos frescos, relleno de champiñones salteados 
+      y queso derretido que aporta una textura cremosa y deliciosa. Una receta sencilla y nutritiva, perfecta para comenzar el día con energía.
+      <br>
+       <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://www.gastrolabweb.com/u/fotografias/m/2021/4/12/f850x638-11552_89041_5050.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Molletes gratinados con queso </ion-card-title>
+      <ion-card-subtitle>Un clásico mexicano sencillo y delicioso</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+       lPan crujiente cubierto con frijoles refritos, queso derretido y acompañado con pico de gallo fresco. Una receta rápida y llena de sabor,
+        perfecta para un desayuno o cena ligera
+      <br>
+        <ion-button class="btn-receta">Receta</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://cdn.elcocinerocasero.com/imagen/paso-receta/1000/2017-12-26-00-18-33/huevos-rancheros-mexicanos-paso-6.jpeg"
+    />
+    <ion-card-header>
+      <ion-card-title>Huevos rancheros con salsa casera </ion-card-title>
+      <ion-card-subtitle>Un desayuno mexicano lleno de tradición</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Huevos fritos servidos sobre tortillas calientes y bañados con una deliciosa salsa casera de tomate y especias. Una receta clásica, 
+      llena de sabor y perfecta para comenzar el día con energía.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://www.cocinavital.mx/wp-content/uploads/2025/04/hot-cakes-de-platano-y-avena.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Hotcakes de avena con plátano</ion-card-title>
+      <ion-card-subtitle>Un desayuno saludable y delicioso</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+     Esponjosos hotcakes preparados con avena y plátano natural, que aportan un sabor dulce y una textura suave. Una receta nutritiva y perfecta para empezar el día con energía.
+      <br>
+     <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://imag.bonviveur.com/waffles.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title>Waffles </ion-card-title>
+      <ion-card-subtitle>Un desayuno crujiente y delicioso</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Dorados y esponjosos waffles recién hechos, con una textura crujiente por fuera y suave por dentro. Perfectos para acompañar con miel, frutas frescas o crema batida y
+       disfrutar de un desayuno dulce y especial.
+       <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://comedera.com/wp-content/uploads/sites/9/2023/06/S95eRFiA.jpeg"
+    />
+    <ion-card-header>
+      <ion-card-title>Burrito de desayuno con huevo, papas y tocino </ion-card-title>
+      <ion-card-subtitle>Un desayuno completo y lleno de sabor</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Suave tortilla de harina rellena con huevos revueltos, papas doradas y crujiente tocino, creando una combinación deliciosa y reconfortante. Una receta perfecta para 
+      comenzar el día con un desayuno abundante y lleno de energía.
+      <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+   <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://i.ytimg.com/vi/EOO0BrD5qo0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCGrYVAD1QZ4d-pKLxA_iGyM_-riw"
+    />
+    <ion-card-header>
+      <ion-card-title>Pan francés relleno de crema y fresas</ion-card-title>
+      <ion-card-subtitle>Un desayuno dulce y especial</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+     Suaves rebanadas de pan francés doradas a la perfección, rellenas con una deliciosa crema y fresas frescas que aportan un toque dulce y refrescante. Una receta perfect
+     a para disfrutar un desayuno o brunch lleno de sabor.
+     <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+      
+    </ion-card-content>
+  </ion-card>
+   <ion-card>
+    <img
+      alt="Silhouette of mountains"
+      src="https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2023/12/Shakshuka-main-1.jpg"
+    />
+    <ion-card-header>
+      <ion-card-title> Shakshuka</ion-card-title>
+      <ion-card-subtitle>Un desayuno lleno de sabor y tradición</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+    Huevos cocinados en una aromática salsa de tomate con especias, pimientos y hierbas que llenan el plato de sabor. Una receta reconfortante y deliciosa, 
+    perfecta para disfrutar con pan y comenzar el día de una manera especial.
+    <br>
+      <ion-button class="btn-receta">Receta</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-menu side="end" contentId="main-content"> </ion-menu
+></ion-content>
